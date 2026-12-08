@@ -1,4 +1,4 @@
-# 洄游 · Migration
+# 洄游 · Miration
 
 ![主界面](docs/screenshot.png)
 
@@ -58,7 +58,7 @@
 | 重复前缀 | DeepSeek 的上下文缓存命中率，在「02 数据流」里直接看得到 |
 | 写周记 | 不重读一周 470 条原始事件（约 1.4 万字 / 9300 token），只读 7 篇日记（约 3000 字） |
 | 幻想推演 | 触发概率封顶 0.60，不然强度 2 会让每条消息都多花一次调用 |
-| 全部模型费 | 插上 [模盒](https://github.com/DaQianL/Mohe)，对话 / 看图 / 听音全走本地显卡，模型费归零 |
+| 全部模型费 | 插上 [模盒](https://github.com/DaQianL/ModelBox)，对话 / 看图 / 听音全走本地显卡，模型费归零 |
 
 安装包 122.5 MB，装完 `C:\Huiyou`。没有账号、没有订阅、没有内购；数据全在 `data` 目录，卸载也不删。
 
@@ -75,12 +75,12 @@
 | | |
 | --- | --- |
 | 版本 | **3.2.0** · 122.5 MB |
-| 安装包 | [Migration-3.2.0.exe](https://github.com/DaQianL/huiyou/releases/latest) |
+| 安装包 | [Miration-3.2.0.exe](https://github.com/DaQianL/Miration/releases/latest) |
 | 系统 | Windows 10 / 11 64 位 |
 | 需要 | 自备 DeepSeek API Key（在「设置」里填） |
-| 可选 | [模盒](https://github.com/DaQianL/Mohe)：本地模型盒子 |
+| 可选 | [模盒](https://github.com/DaQianL/ModelBox)：本地模型盒子 |
 
-历史版本见 [Releases](https://github.com/DaQianL/huiyou/releases)。
+历史版本见 [Releases](https://github.com/DaQianL/Miration/releases)。
 
 ## 安装
 
