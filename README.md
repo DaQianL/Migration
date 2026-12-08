@@ -1,4 +1,4 @@
-# 洄游 · Miration
+# 洄游 · Migration
 
 ![主界面](docs/screenshot.png)
 
@@ -75,12 +75,12 @@
 | | |
 | --- | --- |
 | 版本 | **3.2.0** · 122.5 MB |
-| 安装包 | [Miration-3.2.0.exe](https://github.com/DaQianL/Miration/releases/latest) |
+| 安装包 | [Migration-3.2.0.exe](https://github.com/DaQianL/Migration/releases/latest) |
 | 系统 | Windows 10 / 11 64 位 |
 | 需要 | 自备 DeepSeek API Key（在「设置」里填） |
 | 可选 | [模盒](https://github.com/DaQianL/ModelBox)：本地模型盒子 |
 
-历史版本见 [Releases](https://github.com/DaQianL/Miration/releases)。
+历史版本见 [Releases](https://github.com/DaQianL/Migration/releases)。
 
 ## 安装
 
